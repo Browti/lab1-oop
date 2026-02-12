@@ -1,0 +1,14 @@
+C:\Users\Home\TriangleApp\bin\Debug\net10.0\TriangleApp.exe
+C:\Users\Home\TriangleApp\bin\Debug\net10.0\TriangleApp.deps.json
+C:\Users\Home\TriangleApp\bin\Debug\net10.0\TriangleApp.runtimeconfig.json
+C:\Users\Home\TriangleApp\bin\Debug\net10.0\TriangleApp.dll
+C:\Users\Home\TriangleApp\bin\Debug\net10.0\TriangleApp.pdb
+C:\Users\Home\TriangleApp\obj\Debug\net10.0\TriangleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Home\TriangleApp\obj\Debug\net10.0\TriangleApp.AssemblyInfoInputs.cache
+C:\Users\Home\TriangleApp\obj\Debug\net10.0\TriangleApp.AssemblyInfo.cs
+C:\Users\Home\TriangleApp\obj\Debug\net10.0\TriangleApp.csproj.CoreCompileInputs.cache
+C:\Users\Home\TriangleApp\obj\Debug\net10.0\TriangleApp.dll
+C:\Users\Home\TriangleApp\obj\Debug\net10.0\refint\TriangleApp.dll
+C:\Users\Home\TriangleApp\obj\Debug\net10.0\TriangleApp.pdb
+C:\Users\Home\TriangleApp\obj\Debug\net10.0\TriangleApp.genruntimeconfig.cache
+C:\Users\Home\TriangleApp\obj\Debug\net10.0\ref\TriangleApp.dll
